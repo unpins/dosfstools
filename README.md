@@ -55,5 +55,4 @@ The [Releases](https://github.com/unpins/dosfstools/releases) page has standalon
 
 ## Build notes
 
-- **Windows:** built via [Cosmopolitan](https://github.com/jart/cosmopolitan), not mingw — dosfstools is a POSIX program (termios/langinfo/endian/SIGALRM/sys-ioctl), and mingw lacks that POSIX layer.
 - **Tests:** dosfstools' testsuite runs on native builds (0 failures under static-musl) and auto-skips on cross targets the build host can't execute.
