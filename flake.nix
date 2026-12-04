@@ -84,6 +84,7 @@
     lib.mkStandaloneFlake {
       inherit self;
       name = "dosfstools";
+      license = "GPL-3.0-or-later";
       binName = "dosfstools";
       smoke = [ "--unpin-program=mkfs.fat" "--help" ];
       smokePattern = "[Uu]sage";
